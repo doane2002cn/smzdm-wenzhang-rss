@@ -1,30 +1,30 @@
 # 社区日榜完整榜单
 
-- 抓取时间：2026-11-28 18:57:22 CST
+- 抓取时间：2026-11-29 03:10:13 CST
 - 来源：https://post.smzdm.com/ 首页社区榜日榜
 - 条目数：12
 
-1. [陈皮别只会泡水，这12种搭配才叫会喝](https://post.smzdm.com/talk/p/az8zw00o/)
-   - 陈皮别只会泡水，这12种搭配才叫会喝 同在天空下 33
-2. [冬天减脂别瞎节食，这套断食流程，14天见效](https://post.smzdm.com/talk/p/a4q627mx/)
-   - 冬天减脂别瞎节食，这套断食流程，14天见效 数码专评 28
-3. [买高端奢品家电别只盯国产品牌：瑞典百年家电品牌ASKO探店分享](https://post.smzdm.com/p/a26q2w6n/)
-   - 买高端奢品家电别只盯国产品牌：瑞典百年家电品牌ASKO探店分享 习惯倒计时 105
-4. [每天猛练2小时，精zi废一半？别把自律练成自毁](https://post.smzdm.com/talk/p/a6z567rz/)
-   - 每天猛练2小时，精zi废一半？别把自律练成自毁 食养阿仁 13
-5. [苹果别直接啃了！6款煮水搭配，一杯喝出好状态](https://post.smzdm.com/talk/p/a70g9xzd/)
-   - 苹果别直接啃了！6款煮水搭配，一杯喝出好状态 食养小馆 11
-6. [再见 Codex 和 Claude，美国大豆包给我用爽了！](https://post.smzdm.com/p/a3mrelrn/)
-   - 再见 Codex 和 Claude，美国大豆包给我用爽了！ 程序员鱼皮 66
-7. [几块钱让几百块的东西重获新生，爽](https://post.smzdm.com/p/a6z532mn/)
-   - 几块钱让几百块的东西重获新生，爽 新住 40
-8. [6个动作在家练，瘦肚子薄背细小腿，不用跑健身房](https://post.smzdm.com/talk/p/aomgld46/)
-   - 6个动作在家练，瘦肚子薄背细小腿，不用跑健身房 食养小馆 12
-9. [手慢无！今日苹果App Store限免31款精选！（11月28日）](https://post.smzdm.com/talk/p/a5r0mxg8/)
-   - 手慢无！今日苹果App Store限免31款精选！（11月28日） 苹果限免课代表 5
-10. [网易又一神作，比 Typeless 更快还不限额的语音输入法，完全免费](https://post.smzdm.com/p/a95knxq7/)
-   - 网易又一神作，比 Typeless 更快还不限额的语音输入法，完全免费 Ai学习的老章 44
-11. [Mac mini M6三个月跌到4799，最难受的是M4](https://post.smzdm.com/p/awwmgx8k/)
-   - Mac mini M6三个月跌到4799，最难受的是M4 14
-12. [基于DeepSeek Harness的手机插件 DSH Go上线后 Star 破30K，实际体验如何？](https://post.smzdm.com/p/a95knqre/)
-   - 基于DeepSeek Harness的手机插件 DSH Go上线后 Star 破30K，实际体验如何？ 李国宝2049 44
+1. [酷态科10号 Ultra开启退货退款 尽快申请！](https://post.smzdm.com/p/ak8opzvk/)
+   - 酷态科10号 Ultra开启退货退款 尽快申请！ 我家拆迁了很有钱 142
+2. [手慢无！今日苹果App Store限免31款精选！（11月28日）](https://post.smzdm.com/talk/p/a5r0mxg8/)
+   - 手慢无！今日苹果App Store限免31款精选！（11月28日） 苹果限免课代表 8
+3. [GTA6惨遭破解，我火速抄底日版PS5！这才是最低成本方案](https://post.smzdm.com/p/a82w7wql/)
+   - GTA6惨遭破解，我火速抄底日版PS5！这才是最低成本方案 斑鸠 45
+4. [戴错戒指尴尬到抠脚！10根手指含义完全不一样，别再乱戴了](https://post.smzdm.com/talk/p/a70g9mvl/)
+   - 戴错戒指尴尬到抠脚！10根手指含义完全不一样，别再乱戴了 叮铛格格 12
+5. [6个动作在家练，瘦肚子薄背细小腿，不用跑健身房](https://post.smzdm.com/talk/p/aomgld46/)
+   - 6个动作在家练，瘦肚子薄背细小腿，不用跑健身房 食养小馆 14
+6. [董明珠出口成脏：员工替领导着想，也满足不了领导既要又要](https://post.smzdm.com/p/aomgk7qr/)
+   - 董明珠出口成脏：员工替领导着想，也满足不了领导既要又要 老哥帮你探探路 12
+7. [Mac mini M6三个月跌到4799，最难受的是M4](https://post.smzdm.com/p/awwmgx8k/)
+   - Mac mini M6三个月跌到4799，最难受的是M4 18
+8. [星芒O1Pro三天激活4700台：四档价格，只有一档吃得到国补](https://post.smzdm.com/p/axk65ge2/)
+   - 星芒O1Pro三天激活4700台：四档价格，只有一档吃得到国补 5
+9. [299 的优衣库衣服能降到 99，周五的「限时特优」却只降两档：买之前，先分清「超值精选」和「限时特优」](https://post.smzdm.com/p/avgv56lm/)
+   - 299 的优衣库衣服能降到 99，周五的「限时特优」却只降两档：买之前，先分清「超值精选」和「限时特优」 44
+10. [推荐4部韩星「全度妍」为艺术献身之作！](https://post.smzdm.com/p/apqw72o0/)
+   - 推荐4部韩星「全度妍」为艺术献身之作！ 好剧观 105
+11. [终于有人把五险一金讲清楚了，断缴影响一次说明白](https://post.smzdm.com/talk/p/anv5ek27/)
+   - 终于有人把五险一金讲清楚了，断缴影响一次说明白 值友2845478849 3
+12. [子品牌起不来？星芒O1 Pro三天只卖了4700台，](https://post.smzdm.com/p/a95km980/)
+   - 子品牌起不来？星芒O1 Pro三天只卖了4700台， mediomo 2
