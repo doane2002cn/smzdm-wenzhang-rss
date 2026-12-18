@@ -1,30 +1,30 @@
 # 社区日榜完整榜单
 
-- 抓取时间：2026-12-19 02:28:02 CST
+- 抓取时间：2026-12-19 06:29:45 CST
 - 来源：https://post.smzdm.com/ 首页社区榜日榜
 - 条目数：12
 
-1. [苹果给 Apple ID 换区上锁：用着两个账号的，这事跟你没关系](https://post.smzdm.com/p/a95kr4l0/)
-   - 苹果给 Apple ID 换区上锁：用着两个账号的，这事跟你没关系 机圈清醒哥 47
-2. [《复联5》被骂了一整天，漫威还有七部比它更惨](https://post.smzdm.com/p/ak8oqz54/)
+1. [《复联5》被骂了一整天，漫威还有七部比它更惨](https://post.smzdm.com/p/ak8oqz54/)
    - 《复联5》被骂了一整天，漫威还有七部比它更惨 老哥帮你探探路 32
-3. [手慢无！今日苹果App Store限免14款精选！（12月18日）](https://post.smzdm.com/talk/p/a95krpmo/)
+2. [手慢无！今日苹果App Store限免14款精选！（12月18日）](https://post.smzdm.com/talk/p/a95krpmo/)
    - 手慢无！今日苹果App Store限免14款精选！（12月18日） 苹果限免课代表 12
-4. [诺基亚E52：9.9毫米，和一台让你忘了充电器在哪里的S60手机](https://post.smzdm.com/p/ad7oko9p/)
+3. [诺基亚E52：9.9毫米，和一台让你忘了充电器在哪里的S60手机](https://post.smzdm.com/p/ad7oko9p/)
    - 诺基亚E52：9.9毫米，和一台让你忘了充电器在哪里的S60手机 电影fans 22
-5. [各种各样的钳子，你见过多少种？](https://post.smzdm.com/talk/p/avgvlvm4/)
-   - 各种各样的钳子，你见过多少种？ 草莓黄糕 13
-6. [买黄金别只看克重！这些小吊坠的寓意，挑礼物真的用得上](https://post.smzdm.com/talk/p/apqwnm99/)
+4. [各种各样的钳子，你见过多少种？](https://post.smzdm.com/talk/p/avgvlvm4/)
+   - 各种各样的钳子，你见过多少种？ 草莓黄糕 14
+5. [买黄金别只看克重！这些小吊坠的寓意，挑礼物真的用得上](https://post.smzdm.com/talk/p/apqwnm99/)
    - 买黄金别只看克重！这些小吊坠的寓意，挑礼物真的用得上 值友9073546847 10
-7. [以为04年的，其实是74年的：谢金燕的状态普通人真正能抄的是什么](https://post.smzdm.com/talk/p/anv5849v/)
-   - 以为04年的，其实是74年的：谢金燕的状态普通人真正能抄的是什么 物超所值_mk 11
-8. [新国标来了，小米米家可能要彻底变了](https://post.smzdm.com/p/a82wq9ll/)
-   - 新国标来了，小米米家可能要彻底变了 小晞爱数码 11
-9. [被骂矿渣的新3070Ti：用了3080Ti的核心，躺了四年零八个月](https://post.smzdm.com/p/a70gmg29/)
+6. [以为04年的，其实是74年的：谢金燕的状态普通人真正能抄的是什么](https://post.smzdm.com/talk/p/anv5849v/)
+   - 以为04年的，其实是74年的：谢金燕的状态普通人真正能抄的是什么 物超所值_mk 14
+7. [新国标来了，小米米家可能要彻底变了](https://post.smzdm.com/p/a82wq9ll/)
+   - 新国标来了，小米米家可能要彻底变了 小晞爱数码 13
+8. [被骂矿渣的新3070Ti：用了3080Ti的核心，躺了四年零八个月](https://post.smzdm.com/p/a70gmg29/)
    - 被骂矿渣的新3070Ti：用了3080Ti的核心，躺了四年零八个月 4
-10. [7.5英寸能插5G卡打电话！荣耀平板X10 Note官宣](https://post.smzdm.com/p/a03vwopr/)
-   - 7.5英寸能插5G卡打电话！荣耀平板X10 Note官宣 小晞爱数码 7
-11. [日常控糖，坚持这些好习惯！](https://post.smzdm.com/talk/p/a5r090kk/)
+9. [7.5英寸能插5G卡打电话！荣耀平板X10 Note官宣](https://post.smzdm.com/p/a03vwopr/)
+   - 7.5英寸能插5G卡打电话！荣耀平板X10 Note官宣 小晞爱数码 9
+10. [日常控糖，坚持这些好习惯！](https://post.smzdm.com/talk/p/a5r090kk/)
    - 日常控糖，坚持这些好习惯！ 同友华每日分享 5
-12. [Steam冬促把3A打成白菜价，10元《战地》、40元《双人成行》，钱包直接跨年加班！](https://post.smzdm.com/p/a26qp27q/)
-   - Steam冬促把3A打成白菜价，10元《战地》、40元《双人成行》，钱包直接跨年加班！ 玩家直呼内行 25
+11. [Steam冬促把3A打成白菜价，10元《战地》、40元《双人成行》，钱包直接跨年加班！](https://post.smzdm.com/p/a26qp27q/)
+   - Steam冬促把3A打成白菜价，10元《战地》、40元《双人成行》，钱包直接跨年加班！ 玩家直呼内行 28
+12. [999元阔直板被刷机党"承包"：ColorOS、澎湃OS随便换](https://post.smzdm.com/p/aqrkell7/)
+   - 999元阔直板被刷机党"承包"：ColorOS、澎湃OS随便换 6
